@@ -1,0 +1,15 @@
+{
+  "title": "Don't Answer the Second Knock",
+  "description": "My grandmother had one rule for the farmhouse. I should have listened.",
+  "tags": ["scary stories", "horror", "creepy", "short horror story", "scary shorts"],
+  "cards": [
+    {"text": "My grandmother had one rule for the farmhouse.", "dur": 4.5},
+    {"text": "If someone knocks at night, open the door.", "dur": 4.5},
+    {"text": "If they knock a second time… don't.", "dur": 5.0},
+    {"text": "Last night, someone knocked.", "dur": 4.5, "knocks": 2},
+    {"text": "I opened the door. Nobody was there.", "dur": 4.5},
+    {"text": "I locked it and went back to bed.", "dur": 4.0},
+    {"text": "Then it came again. Three slow knocks.", "dur": 5.5, "knocks": 3},
+    {"text": "From inside my closet.", "dur": 5.0, "accent": true}
+  ]
+}
